@@ -1,0 +1,15 @@
+# ignore Obsidian's settings (plugin, hotkey config)
+.obsidian/
+
+# ignore Obsidian plugin config
+.obsidian/plugins
+
+# ignore Obsidian workspace cache
+.obsidian/workspace.json
+
+# ignore untitled notes
+Untitled*
+
+# ignore OS settings, caches
+.DS_Store
+.trash/
