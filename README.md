@@ -1,3 +1,3 @@
-# obsidian-vault
+# vault
 
-This is a personal vault for notes.
+This is an Obsidian vault for research.
